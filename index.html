@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arizona's Landscaping | Phoenix, AZ</title>
+<meta name="description" content="Arizona's Landscaping serves Phoenix and surrounding areas. Call (602) 524-3468 for landscaping service.">
+<style>
+:root{
+  --desert:#d8b98a;
+  --sand:#f1e4cf;
+  --clay:#b86643;
+  --sage:#6f7f61;
+  --cactus:#355942;
+  --sun:#e0ad45;
+  --ink:#27231f;
+  --cream:#fbf7ef;
+  --white:#fff;
+  --line:#d4c2a8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--cactus);color:#fff;padding:10px 5vw;display:flex;justify-content:space-between;gap:20px;font-size:.75rem;text-transform:uppercase;letter-spacing:.11em;font-weight:800}
+nav{position:sticky;top:0;z-index:20;background:rgba(251,247,239,.96);backdrop-filter:blur(10px);display:grid;grid-template-columns:250px 1fr auto;align-items:center;padding:15px 5vw;border-bottom:1px solid var(--line)}
+.logo{font-family:Georgia,serif;font-size:1.5rem;color:var(--cactus);font-weight:700}
+.logo small{display:block;font:700 .54rem Arial;letter-spacing:.18em;color:var(--clay);margin-top:6px}
+.links{display:flex;justify-content:center;gap:27px;font-size:.75rem;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:999px;border:1px solid var(--cactus);font-size:.74rem;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+.btn-dark{background:var(--cactus);color:#fff}
+.hero{min-height:760px;display:grid;grid-template-columns:1fr 1fr}
+.hero-copy{padding:85px 6vw;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:.73rem;text-transform:uppercase;letter-spacing:.18em;color:var(--clay);font-weight:900}
+h1{font-family:Georgia,serif;font-size:clamp(4.1rem,7vw,7.3rem);font-weight:400;line-height:.88;letter-spacing:-.055em;margin:18px 0 24px;color:var(--cactus)}
+.hero p{font-size:1.14rem;line-height:1.75;color:#5e554c;max-width:620px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-art{position:relative;overflow:hidden;background:linear-gradient(#e9c990 0 48%,#c78d5c 48% 67%,#99744c 67% 100%);min-height:560px;border-left:1px solid var(--line)}
+.sun{position:absolute;width:190px;height:190px;border-radius:50%;background:var(--sun);right:10%;top:12%;box-shadow:0 0 0 28px rgba(224,173,69,.12)}
+.mountain{position:absolute;left:-5%;right:-5%;bottom:24%;height:230px;background:#8f6a50;clip-path:polygon(0 100%,0 75%,15% 60%,28% 78%,43% 30%,56% 66%,72% 15%,85% 60%,100% 35%,100% 100%)}
+.cactus{position:absolute;left:18%;bottom:13%;width:48px;height:250px;background:var(--cactus);border-radius:25px}
+.cactus:before,.cactus:after{content:"";position:absolute;width:80px;height:34px;background:var(--cactus);border-radius:18px}
+.cactus:before{left:-54px;top:95px;transform:rotate(90deg);transform-origin:right center}
+.cactus:after{right:-54px;top:55px;transform:rotate(90deg);transform-origin:left center}
+.grass{position:absolute;left:0;right:0;bottom:0;height:120px;background:repeating-linear-gradient(83deg,#58724f 0 10px,#78906c 10px 18px,#405b3d 18px 26px)}
+.hero-card{position:absolute;right:28px;bottom:28px;background:rgba(251,247,239,.94);padding:20px 22px;max-width:290px;border:1px solid var(--line)}
+.hero-card strong{display:block;font-family:Georgia,serif;font-size:1.35rem;color:var(--cactus)}
+.hero-card span{display:block;margin-top:6px;color:#756a5f;font-size:.8rem}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--sage);color:#fff}
+.strip div{padding:26px 4vw;border-right:1px solid rgba(255,255,255,.2)}
+.strip div:last-child{border-right:0}
+.strip strong{display:block;font-family:Georgia,serif;font-size:1.7rem}
+.strip span{display:block;margin-top:4px;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:#e2e9de}
+.section{padding:90px 6vw}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:end;margin-bottom:42px}
+h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(3rem,5vw,5.2rem);line-height:.95;margin:8px 0;color:var(--cactus)}
+.lede{color:#70665d;line-height:1.8;max-width:650px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{background:#fff;border:1px solid var(--line);padding:28px;min-height:260px;position:relative}
+.service:nth-child(2){background:var(--sand)}
+.service:nth-child(3){background:#d8dfd2}
+.service .num{font-size:.68rem;text-transform:uppercase;letter-spacing:.15em;color:var(--clay);font-weight:900}
+.service h3{font-family:Georgia,serif;font-size:1.8rem;font-weight:400;color:var(--cactus);margin:60px 0 10px}
+.service p{margin:0;line-height:1.65;color:#6c6258}
+.desert{background:var(--cactus);color:#fff}
+.desert h2{color:#fff}
+.desert .lede{color:#dbe6da}
+.desert-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.tips{display:grid;gap:12px}
+.tips div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:18px 20px}
+.tips strong{display:block;color:#f1cf86;margin-bottom:5px}
+.tips span{color:#e3ece2;line-height:1.55}
+.visit{background:#ead6b5}
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.card{background:var(--cream);border:1px solid var(--line);padding:30px}
+.card h3{font-family:Georgia,serif;font-size:1.8rem;font-weight:400;color:var(--cactus)}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:.86rem}
+footer{background:#263e31;color:#fff;padding:42px 6vw;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.note{font-size:.72rem;color:#756c62;line-height:1.6;margin-top:15px}
+@media(max-width:900px){
+ nav{grid-template-columns:1fr auto}.links{display:none}
+ .hero,.head,.desert-grid,.visit-grid{grid-template-columns:1fr}
+ .hero-art{border-left:0;border-top:1px solid var(--line);min-height:500px}
+ .strip,.services{grid-template-columns:1fr}
+ .strip div{border-right:0;border-bottom:1px solid rgba(255,255,255,.2)}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><span>Phoenix, Arizona</span><span>(602) 524-3468 • Open daily 6 AM–6 PM</span></div>
+
+<nav>
+  <a class="logo" href="#">Arizona's Landscaping<small>PHOENIX & SURROUNDING AREAS</small></a>
+  <div class="links"><a href="#services">Services</a><a href="#desert">Arizona Yards</a><a href="#contact">Contact</a></div>
+  <a class="btn btn-dark" href="tel:+16025243468">Call for Service</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-copy">
+    <div class="kicker">Landscape service • Phoenix</div>
+    <h1>Make the desert feel like home.</h1>
+    <p>Arizona's Landscaping serves Phoenix and surrounding areas with straightforward landscape service built around outdoor spaces that need to survive—and look good in—Arizona conditions.</p>
+    <div class="actions">
+      <a class="btn btn-dark" href="tel:+16025243468">Call (602) 524-3468</a>
+      <a class="btn" href="#services">Explore Services</a>
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="sun"></div>
+    <div class="mountain"></div>
+    <div class="cactus"></div>
+    <div class="grass"></div>
+    <div class="hero-card">
+      <strong>Phoenix outdoor spaces</strong>
+      <span>A portfolio redesign with a distinctly Arizona visual identity instead of generic green-lawn imagery.</span>
+    </div>
+  </div>
+</header>
+
+<section class="strip">
+  <div><strong>7 Days</strong><span>Current listed availability</span></div>
+  <div><strong>6 AM–6 PM</strong><span>Current directory hours</span></div>
+  <div><strong>Phoenix +</strong><span>Surrounding service area</span></div>
+</section>
+
+<section id="services" class="section">
+  <div class="head">
+    <div><div class="kicker">Landscape care</div><h2>Outdoor spaces that work in Arizona.</h2></div>
+    <p class="lede">The public listing for this exact business only confirms landscaping service, so this portfolio concept deliberately avoids pretending it has a detailed published service menu. A client version would confirm each service directly with the owner before launch.</p>
+  </div>
+
+  <div class="services">
+    <article class="service"><div class="num">01 • Landscape care</div><h3>Property Upkeep</h3><p>Recurring landscape care and cleanup designed around keeping outdoor areas tidy, usable and visually consistent.</p></article>
+    <article class="service"><div class="num">02 • Outdoor refresh</div><h3>Yard Improvements</h3><p>A clear place for homeowners to ask about updating tired or neglected outdoor areas without digging through a complicated website.</p></article>
+    <article class="service"><div class="num">03 • Phoenix conditions</div><h3>Desert-Friendly Planning</h3><p>A portfolio direction that emphasizes shade, water-conscious thinking and climate-appropriate landscaping rather than pretending Phoenix is a lush East Coast lawn market.</p></article>
+  </div>
+</section>
+
+<section id="desert" class="section desert">
+  <div class="desert-grid">
+    <div>
+      <div class="kicker" style="color:#e7c67f">Designed for the Valley</div>
+      <h2>Less generic lawn. More Arizona.</h2>
+      <p class="lede">This design direction is intentionally desert-focused: warm sand, clay, cactus green, sage and sun tones. It gives the business a local identity before a visitor reads a single paragraph.</p>
+    </div>
+    <div class="tips">
+      <div><strong>Heat-aware</strong><span>Outdoor planning should account for the Valley's intense sun and summer heat.</span></div>
+      <div><strong>Water-conscious</strong><span>Arizona homeowners often value landscapes that look intentional without demanding excessive water.</span></div>
+      <div><strong>Low-maintenance appeal</strong><span>The website can sell a cleaner, easier outdoor space—not just “landscaping.”</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section visit">
+  <div class="head"><div><div class="kicker">Phoenix & surrounding areas</div><h2>Start with a call.</h2></div></div>
+  <div class="visit-grid">
+    <div class="card">
+      <h3>Arizona's Landscaping</h3>
+      <p>Phoenix, AZ 85001<br>Serving Phoenix and surrounding areas</p>
+      <div class="actions"><a class="btn btn-dark" href="tel:+16025243468">Call (602) 524-3468</a></div>
+    </div>
+    <div class="card">
+      <h3>Current Listed Hours</h3>
+      <div class="hours">
+        <div><b>Sunday – Saturday</b><span>6:00 AM – 6:00 PM</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="note">Portfolio redesign concept based on the current CityOf.com listing for Arizona's Landscaping in Phoenix. That listing confirms the business name, phone number, general Phoenix location, surrounding service area and daily 6 AM–6 PM hours, but does not publish a detailed verified service catalog. Any commercial version should confirm services, exact address, licensing and project photography directly with the business.</p>
+</section>
+
+<footer>
+  <div class="logo" style="color:#fff">Arizona's Landscaping<small style="color:#e6c98d">PHOENIX • DESERT-READY OUTDOOR SPACES</small></div>
+  <small>Website redesign concept</small>
+</footer>
+</body>
+</html>
